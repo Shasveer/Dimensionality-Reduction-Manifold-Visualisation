@@ -6,7 +6,7 @@ reduction and visualization.
 ## Dataset
 
 The repository includes `mzansi_customers.csv`, sourced from the
-[Phase 3 anomaly-detection repository](https://github.com/Shasveer/Phase-3-Density-Based-Anomaly-Detection-Local-Outliers).
+[Phase 1 data-generation and preprocessing repository](https://github.com/Shasveer/Phase-1-Data-Generation-Preprocessing-Distance-Geometry).
 The script selects numeric columns, imputes blank numeric values with their
 column means, and standardizes the features. Non-numeric columns, such as the
 customer ID, are excluded.
